@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-03
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398462
 **Subject:** Consciousness Studies
@@ -183,4 +183,4 @@ Stern, D. N. (1985). *The interpersonal world of the infant*. Basic Books.
 von Bertalanffy, L. (1968). *General System Theory: Foundations, Development, Applications*. George Braziller.
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2024). *The Architecture of Consciousness: An Analysis of the Ten Psychodynamic Dimensions*. TUOS Press. DOI: [10.5281/zenodo.18398462](https://doi.org/10.5281/zenodo.18398462). Author ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+**Formal Citation:** Dion Fryson, Ph.D. (2024). *The Architecture of Consciousness: An Analysis of the Ten Psychodynamic Dimensions*. TUOS Press. DOI: [10.5281/zenodo.18398462](https://doi.org/10.5281/zenodo.18398462). Author ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
